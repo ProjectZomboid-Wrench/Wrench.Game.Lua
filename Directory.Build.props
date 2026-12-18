@@ -2,7 +2,7 @@
 
     <PropertyGroup>
         <WrenchPackages Condition="'$(WrenchPackages)' == ''">$(MSBuildThisFileDirectory)../packages/</WrenchPackages>
-        <Version>42.23.0-prerelease.1</Version>
+        <Version>42.23.0-prerelease.2</Version>
         <Authors>LambdaSix</Authors>
         <RepositoryUrl>https://github.com/ProjectZomboid-Wrench/Wrench.Game.Lua</RepositoryUrl>
         <PackageOutputPath>$(WrenchPackages)</PackageOutputPath>
